@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dceeff, #f3e9ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+.page { width: 100%; max-width: 760px; }
+.student-card {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    background: white;
+    padding: 30px;
+    border: 2px solid #d9e4f2;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px #173b6720;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.student-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px #173b6730;
+}
+.student-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #dceaff;
+}
+.student-info { flex: 1; }
+.tag { color: #2873b9; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+h1 { color: #173b67; margin: 8px 0; }
+.course { color: #596b80; font-weight: bold; }
+.details { line-height: 1.55; color: #333; overflow-wrap: anywhere; }
+.status { display: inline-block; background: #eaf4ff; color: #175b96; padding: 9px 13px; border-radius: 20px; }
+@media (max-width: 600px) {
+    .student-card { flex-direction: column; text-align: center; padding: 22px; }
+    .student-photo { width: 145px; height: 145px; }
+    .details { text-align: left; }
+}

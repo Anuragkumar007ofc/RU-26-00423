@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; color: #243247; line-height: 1.6; }
+.hero { background: linear-gradient(120deg, #153b66, #287bb5); color: white; min-height: 390px; padding: 20px 8%; }
+nav { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; }
+.logo { color: white; font-size: 21px; font-weight: bold; text-decoration: none; }
+.nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links a:hover { text-decoration: underline; }
+.intro { padding: 55px 0 45px; }
+.eyebrow { letter-spacing: 2px; font-size: 12px; }
+.intro h1 { font-size: clamp(34px, 6vw, 54px); margin: 8px 0; }
+.button { display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 6px; background: white; color: #174b79; text-decoration: none; font-weight: bold; }
+.section { padding: 42px 8%; max-width: 1100px; margin: auto; }
+.section h2 { color: #174b79; }
+.shaded { max-width: none; background: #f1f6fb; }
+.shaded > * { max-width: 900px; margin-left: auto; margin-right: auto; }
+.item { border-left: 3px solid #287bb5; padding-left: 16px; margin: 18px auto; max-width: 900px; }
+.skills-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.skills-list span { background: #e3f0fb; color: #174b79; padding: 9px 15px; border-radius: 20px; }
+footer { text-align: center; padding: 18px; background: #153b66; color: white; }
+@media (max-width: 600px) {
+    .hero { padding: 18px 6%; }
+    nav { align-items: flex-start; flex-direction: column; }
+    .nav-links { gap: 12px; }
+    .section { padding: 32px 6%; }
+}
